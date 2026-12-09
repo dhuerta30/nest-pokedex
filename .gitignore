@@ -4,6 +4,8 @@
 /mongo
 /build
 
+.env
+
 # TypeScript build cache
 *.tsbuildinfo
 
